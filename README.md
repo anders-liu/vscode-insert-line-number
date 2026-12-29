@@ -11,7 +11,12 @@ This extension is used to insert line number to a text document which is being e
 
 ## Features
 
-The line numbers can be inserted to selected lines or the whole document if no any selected lines.
+With a single cursor, the command numbers the current line. With multiple cursors
+or selections, it numbers each selected line once, from top to bottom.
+Unselected lines stay unchanged. Select all to number the whole document.
+
+For example, with cursors on lines 2, 4 and 6, the default format inserts
+1, 2 and 3. Set `"start": "current"` to insert 2, 4 and 6 instead.
 
 User can select different formats among multiple predefined formats, which can be defined in settings.
 
